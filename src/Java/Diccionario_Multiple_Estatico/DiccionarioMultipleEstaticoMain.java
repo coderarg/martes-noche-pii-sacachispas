@@ -1,7 +1,7 @@
 import Implementacion.DiccionarioMultipleEstatico;
 import Interface.DiccionarioMultipleTDA;
 
-public class Main {
+public class DiccionarioMultipleEstaticoMain {
     public static void main(String[] args) {
         DiccionarioMultipleTDA d = new DiccionarioMultipleEstatico();
 

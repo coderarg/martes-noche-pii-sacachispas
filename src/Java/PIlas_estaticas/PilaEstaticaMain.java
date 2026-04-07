@@ -3,7 +3,7 @@ import Implementacion.Estrategia_2;
 import Implementacion.Estrategia_3;
 import Interfaces.PilaTDA;
 
-public class Main {
+public class PilaEstaticaMain {
     public static void main(String[] args) {
 
         PilaTDA p1 = new Estrategia_1();
