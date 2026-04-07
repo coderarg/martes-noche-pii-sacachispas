@@ -4,7 +4,7 @@ import Implementacion.Estrategia_3;
 import Interfaces.PilaTDA;
 
 public class PilaEstaticaMain {
-    public static void main(String[] args) {
+    public static void ejecutar() {
 
         PilaTDA p1 = new Estrategia_1();
         PilaTDA p2 = new Estrategia_2();
@@ -36,5 +36,9 @@ public class PilaEstaticaMain {
         System.out.println("¿Pila vacía?: " + pila.PilaVacia());
 
         System.out.println();
+    }
+
+    public static void main(String[] args) {
+        ejecutar();
     }
 }
