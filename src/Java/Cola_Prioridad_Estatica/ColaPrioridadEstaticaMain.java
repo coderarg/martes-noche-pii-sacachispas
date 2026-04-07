@@ -1,7 +1,7 @@
 import Implementacion.ColaPrioridadEstatica;
 import Interface.ColaPrioridadTDA;
 
-public class Main {
+public class ColaPrioridadEstaticaMain {
     public static void main(String[] args) {
         ColaPrioridadTDA cola = new ColaPrioridadEstatica();
 

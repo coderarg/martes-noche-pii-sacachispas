@@ -3,7 +3,7 @@ import Interface.ConjuntoTDA;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
+public class ConjuntoEstaticoMain {
     public static void main(String[] args) {
         ConjuntoTDA c = new ConjuntoEstatico();
 

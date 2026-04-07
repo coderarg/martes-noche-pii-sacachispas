@@ -1,7 +1,7 @@
 import Implementacion.DiccionarioSimpleEstatico;
 import Interface.DiccionarioSimpleTDA;
 
-public class Main {
+public class DiccionarioSimpleEstaticoMain {
     public static void main(String[] args) {
         DiccionarioSimpleTDA d = new DiccionarioSimpleEstatico();
 
